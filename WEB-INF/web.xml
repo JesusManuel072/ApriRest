@@ -1,0 +1,31 @@
+<web-app>
+
+    <servlet>
+        <servlet-name>SaludoController</servlet-name>
+        <servlet-class>apiRest.controllers.SaludoController</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>SaludoController</servlet-name>
+        <url-pattern>/api/saludo</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>PersonaController</servlet-name>
+        <servlet-class>apiRest.controllers.PersonaController</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>PersonaController</servlet-name>
+        <url-pattern>/api/persona</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>VersionController</servlet-name>
+        <servlet-class>apiRest.controllers.VersionController</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>VersionController</servlet-name>
+        <url-pattern>/api/version</url-pattern>
+    </servlet-mapping>
+
+</web-app>
+
